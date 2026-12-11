@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>13</title>
+<style>
+  body { background: black; color: white; text-align: center; font-family: 'Courier New', monospace; padding: 40px 20px; }
+  h1 { letter-spacing: 5px; }
+  .mystery { max-width: 500px; margin: 0 auto; text-align: left; line-height: 1.8; }
+  .small { color: #555; font-size: 12px; margin-top: 50px; }
+</style>
+</head>
+<body>
+
+<div id="locked">
+  <br><br><br>
+  <h1>Its Not January 13th Yet</h1>
+  <p style="color:#777;">Come back on January 13th.</p>
+  <p class="small">He is still sleeping.</p>
+</div>
+
+<div id="unlocked" style="display:none;">
+  <h1>JANUARY 13TH</h1>
+  <p style="color:red;">You came back.</p>
+  <br>
+  <div class="mystery">
+    <p>JAN13</p>
+    <p>ITS WAITING</p>
+    <p>ITS THE KEY</p>
+    <p>IT WILL COME</p>
+    <br>
+    <p>Every year, on this exact day, I hear the same sound.</p>
+    <p>Not a knock. Not a voice.</p>
+    <p>Just breathing. Right behind the door.</p>
+    <br>
+    <p>I stopped locking the door.</p>
+    <p>Because locks don't matter anymore.</p>
+    <p>He already knows how to get in.</p>
+    <br>
+    <p>If you are reading this, it means you also heard it.</p>
+    <p>Don't answer.</p>
+    <p>Don't say his name.</p>
+    <p>Just close this page and wait until next year.</p>
+    <br>
+    <p style="color:#555;">- 13</p>
+  </div>
+  <p class="small">See you next January 13th.</p>
+</div>
+
+<script>
+  var now = new Date();
+  var bulan = now.getMonth();
+  var tanggal = now.getDate();
+
+  if (bulan === 0 && tanggal === 13) {
+    document.getElementById("locked").style.display = "none";
+    document.getElementById("unlocked").style.display = "block";
+  } else {
+    document.getElementById("locked").style.display = "block";
+    document.getElementById("unlocked").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
